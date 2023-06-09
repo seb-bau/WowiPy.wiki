@@ -16,7 +16,7 @@ Beispiel:
 Es gibt Stammdaten, die nicht täglich aktualisiert werden müssen - die wenigsten Unternehmen werden täglich ein Gebäude fertigstellen. Die Caching-Mechanismen ermöglichen es so z.B. den gesamten Bestand vorzuhalten, der dann ggf. wöchentlich oder monatlich aktualisiert werden kann.
 
 #### IDE TypeHints
-Wenn Sie ein IDE (z.B. PyCharm oder MS Visual Studio Code) verwenden, werden die entsprechenden Eigenschaften und Methoden einer Klasse direkt  
+Wenn Sie eine IDE (z.B. PyCharm oder MS Visual Studio Code) verwenden, werden die entsprechenden Eigenschaften und Methoden einer Klasse direkt  
 während der Entwicklung angezeigt, ohne dass die Namen der Eigenschaften bekannt sein müssen.
 Beispiel:
 ![grafik](https://github.com/seb-bau/WowiPy/assets/1752429/03ad80d7-c836-4e66-a477-de7abf570a65)
