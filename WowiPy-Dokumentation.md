@@ -1,5 +1,3 @@
-## WowiPy - Python OPENWOWI Wrapper
-
 Diese Dokumentation befindet sich aktuell im Aufbau.
 
 ### Inhalt
